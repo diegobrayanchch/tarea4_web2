@@ -1,0 +1,76 @@
+body {
+    display: grid;
+    grid-template-areas: 
+        "cabecera cabecera cabecera"
+        "menu menu menu"
+        "col1 col2 col3"
+        "pie pie pie";
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto 330px auto; /* 1fr para que el contenido crezca */
+    min-height: 100vh; /* Para que ocupe toda la pantalla */
+    margin: 0;
+    gap: 10px; /* Espacio entre celdas para que no se vean pegadas */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; /* Fondo general suave */
+    color: #333;
+}
+
+/* Cabecera: Azul oscuro profundo */
+.t { 
+    grid-area: cabecera; 
+    background-color: #1a2a6c; 
+    color: white;
+    text-align: center; 
+    padding: 20px;
+    border-bottom: 4px solid #f2a900; /* Un detalle en dorado/ámbar */
+}
+
+/* Menú: Gris azulado claro */
+.m { 
+    grid-area: menu; 
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Columna 1: Azul grisáceo suave */
+.c1 { 
+    grid-area: col1; 
+    background-color: #e9ecef; 
+    padding: 20px;
+    border-radius: 8px; /* Bordes redondeados para modernidad */
+}
+
+/* Columna 2 (Principal): Blanco */
+.c2 { 
+    grid-area: col2; 
+    background-color: #ffffff; 
+    padding: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* Sombra sutil */
+}
+
+/* Columna 3 (Lateral): Azul cielo apagado */
+.car { 
+    grid-area: col3; 
+    background-color: #d1d9e6; 
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Pie de página: Gris muy oscuro */
+.p1 { 
+    grid-area: pie; 
+    background-color: #212529; 
+    color: #adb5bd;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Asegurar que el h1 no tenga margenes extra */
+h1 { margin: 0; }
